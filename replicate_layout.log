@@ -1,0 +1,93 @@
+11-20 21:14:02 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 473:Plugin executed on: 'win32'
+11-20 21:14:02 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 474:Plugin executed with python version: '3.11.5 (main, Jan 23 2026, 07:39:48) [MSC v.1944 64 bit (AMD64)]'
+11-20 21:14:02 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 475:KiCad build version: 10.0.4
+11-20 21:14:02 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 476:Plugin version: 5.0.1
+11-20 21:14:02 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 477:Frame repr: <wx._core.Frame object at 0x000001DD250DCB80>
+11-20 21:55:26 freerouting 123:Starting _run_steps...
+11-20 21:55:26 freerouting 127:Loaded board: PLACA DE CONTROL.kicad_pcb
+11-20 21:55:26 freerouting 134:Freerouting jar configured at: jar/freerouting-2.4.1.jar
+11-20 21:55:26 freerouting 147:Using temp routing dir due to spaces in path: C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_1ws8iki8
+11-20 21:55:26 freerouting 163:Progress dialog displayed.
+11-20 21:55:26 freerouting 179:Background thread checking Java and JSON/API availability...
+11-20 21:55:31 freerouting 118:Found Java in system PATH (C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE).
+11-20 21:55:31 freerouting 188:Java version check: ok=True, path=C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+11-20 21:55:31 freerouting 240:=== Routing mode: DSN (default) ===
+11-20 21:55:31 freerouting 473:Executing DSN stages...
+11-20 21:55:31 freerouting 101:Exporting board to DSN via pcbnew.ExportSpecctraDSN...
+11-20 21:55:31 freerouting 103:Trying standard pcbnew.ExportSpecctraDSN(filename)...
+11-20 21:55:32 freerouting 117:DSN export succeeded.
+11-20 21:55:32 freerouting 125:Sanitizing exported DSN file...
+11-20 21:55:32 freerouting 135:Sanitization complete.
+11-20 21:55:32 freerouting 92:Saved debug input DSN to: C:\Users\Victor Fariña\AppData\Local\freerouting\logs\kicad\freerouting_input_board.dsn
+11-20 21:55:32 freerouting 156:Built DSN routing command: C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE -jar C:\Users\Victor Fariña\Documents\KiCad\10.0\3rdparty\plugins\app_freerouting_kicad-plugin\jar\freerouting-2.4.1.jar -de C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_3jn6x5hc\freerouting.dsn -do C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_3jn6x5hc\freerouting.ses -host KiCad --gui.enabled=false --api_server.enabled=false --mcp_server.enabled=false --logging.file.location=C:\Users\Victor Fariña\AppData\Local\freerouting\logs\kicad
+11-20 21:55:47 freerouting 494:ProcessThread completed. Terminating dialog...
+11-20 21:55:47 freerouting 291:Destroying ProcessDialog before applying results.
+11-20 21:55:47 freerouting 313:Importing Specctra SES file into KiCad (DSN mode)...
+11-20 21:55:47 freerouting 211:Saved debug output SES (as DSN filename) to: C:\Users\Victor Fariña\AppData\Local\freerouting\logs\kicad\freerouting_output_board.dsn
+11-20 21:55:47 freerouting 215:Importing Specctra SES into KiCad...
+11-20 21:55:47 freerouting 217:Trying standard pcbnew.ImportSpecctraSES(filename)...
+11-20 21:55:47 freerouting 231:SES import succeeded.
+11-20 21:55:47 freerouting 236:KiCad UI refreshed after DSN import.
+11-20 21:55:56 freerouting 123:Starting _run_steps...
+11-20 21:55:56 freerouting 127:Loaded board: PLACA DE CONTROL.kicad_pcb
+11-20 21:55:56 freerouting 134:Freerouting jar configured at: jar/freerouting-2.4.1.jar
+11-20 21:55:56 freerouting 147:Using temp routing dir due to spaces in path: C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_5625fnzu
+11-20 21:55:57 freerouting 163:Progress dialog displayed.
+11-20 21:55:57 freerouting 179:Background thread checking Java and JSON/API availability...
+11-20 21:56:02 freerouting 118:Found Java in system PATH (C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE).
+11-20 21:56:02 freerouting 188:Java version check: ok=True, path=C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+11-20 21:56:02 freerouting 240:=== Routing mode: DSN (default) ===
+11-20 21:56:02 freerouting 473:Executing DSN stages...
+11-20 21:56:02 freerouting 101:Exporting board to DSN via pcbnew.ExportSpecctraDSN...
+11-20 21:56:02 freerouting 103:Trying standard pcbnew.ExportSpecctraDSN(filename)...
+11-20 21:56:02 freerouting 117:DSN export succeeded.
+11-20 21:56:02 freerouting 125:Sanitizing exported DSN file...
+11-20 21:56:02 freerouting 135:Sanitization complete.
+11-20 21:56:02 freerouting 92:Saved debug input DSN to: C:\Users\Victor Fariña\AppData\Local\freerouting\logs\kicad\freerouting_input_board.dsn
+11-20 21:56:02 freerouting 156:Built DSN routing command: C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE -jar C:\Users\Victor Fariña\Documents\KiCad\10.0\3rdparty\plugins\app_freerouting_kicad-plugin\jar\freerouting-2.4.1.jar -de C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_ztqgixhs\freerouting.dsn -do C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_ztqgixhs\freerouting.ses -host KiCad --gui.enabled=false --api_server.enabled=false --mcp_server.enabled=false --logging.file.location=C:\Users\Victor Fariña\AppData\Local\freerouting\logs\kicad
+11-20 21:56:17 freerouting 494:ProcessThread completed. Terminating dialog...
+11-20 21:56:17 freerouting 291:Destroying ProcessDialog before applying results.
+11-20 21:56:17 freerouting 313:Importing Specctra SES file into KiCad (DSN mode)...
+11-20 21:56:17 freerouting 211:Saved debug output SES (as DSN filename) to: C:\Users\Victor Fariña\AppData\Local\freerouting\logs\kicad\freerouting_output_board.dsn
+11-20 21:56:17 freerouting 215:Importing Specctra SES into KiCad...
+11-20 21:56:17 freerouting 217:Trying standard pcbnew.ImportSpecctraSES(filename)...
+11-20 21:56:17 freerouting 231:SES import succeeded.
+11-20 21:56:17 freerouting 236:KiCad UI refreshed after DSN import.
+11-20 21:58:16 freerouting 123:Starting _run_steps...
+11-20 21:58:16 freerouting 127:Loaded board: PLACA DE CONTROL.kicad_pcb
+11-20 21:58:16 freerouting 134:Freerouting jar configured at: jar/freerouting-2.4.1.jar
+11-20 21:58:16 freerouting 147:Using temp routing dir due to spaces in path: C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_qt4idltz
+11-20 21:58:16 freerouting 163:Progress dialog displayed.
+11-20 21:58:16 freerouting 179:Background thread checking Java and JSON/API availability...
+11-20 21:58:21 freerouting 118:Found Java in system PATH (C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE).
+11-20 21:58:21 freerouting 188:Java version check: ok=True, path=C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+11-20 21:58:21 freerouting 240:=== Routing mode: DSN (default) ===
+11-20 21:58:22 freerouting 473:Executing DSN stages...
+11-20 21:58:22 freerouting 101:Exporting board to DSN via pcbnew.ExportSpecctraDSN...
+11-20 21:58:22 freerouting 103:Trying standard pcbnew.ExportSpecctraDSN(filename)...
+11-20 21:58:22 freerouting 117:DSN export succeeded.
+11-20 21:58:22 freerouting 125:Sanitizing exported DSN file...
+11-20 21:58:22 freerouting 135:Sanitization complete.
+11-20 21:58:22 freerouting 92:Saved debug input DSN to: C:\Users\Victor Fariña\AppData\Local\freerouting\logs\kicad\freerouting_input_board.dsn
+11-20 21:58:22 freerouting 156:Built DSN routing command: C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE -jar C:\Users\Victor Fariña\Documents\KiCad\10.0\3rdparty\plugins\app_freerouting_kicad-plugin\jar\freerouting-2.4.1.jar -de C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_ca_nixma\freerouting.dsn -do C:\Users\VICTOR~1\AppData\Local\Temp\freerouting_ca_nixma\freerouting.ses -host KiCad --gui.enabled=false --api_server.enabled=false --mcp_server.enabled=false --logging.file.location=C:\Users\Victor Fariña\AppData\Local\freerouting\logs\kicad
+11-20 21:58:26 freerouting 494:ProcessThread completed. Terminating dialog...
+11-20 21:58:29 freerouting 504:Routing cancelled by user.
+11-20 21:58:29 freerouting 291:Destroying ProcessDialog before applying results.
+11-20 21:58:29 freerouting 317:Routing finished: success=False, cancelled=True
+11-20 23:06:01 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:02:29 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:02:39 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:13:06 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:18:39 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:19:55 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:24:48 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:26:00 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:26:37 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:27:48 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:36:36 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:37:54 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:39:03 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:43:41 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:43:57 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:44:45 freerouting 65:Logging configured successfully in plugin.py.
+11-21 00:53:42 freerouting 65:Logging configured successfully in plugin.py.

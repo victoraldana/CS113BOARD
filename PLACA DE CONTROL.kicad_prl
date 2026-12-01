@@ -8,7 +8,7 @@
     "high_contrast_mode": 0,
     "net_color_mode": 1,
     "opacity": {
-      "images": 0.6,
+      "images": 0.28999999165534973,
       "pads": 1.0,
       "shapes": 1.0,
       "tracks": 1.0,
@@ -53,7 +53,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "00000000_00000000_00002a8a_aaaaaaaf",
     "zone_display_mode": 0
   },
   "git": {
@@ -92,14 +92,14 @@
       9
     ],
     "col_widths": [
-      95,
-      97,
-      109,
-      125,
-      118,
-      131,
-      131,
-      132,
+      96,
+      112,
+      127,
+      146,
+      138,
+      154,
+      153,
+      155,
       58,
       58
     ],
